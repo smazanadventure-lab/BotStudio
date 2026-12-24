@@ -1,0 +1,8 @@
+{
+ "version": "3.22",
+ "code": 43,
+ "file": "BotStudio-3.22.apk",
+ "size": 1586393,
+ "sha256": "29dcf62166636f979a64de7fd351cb5a1fc43e24eaf413aeac2009d169b4b19a",
+ "notes": "- Turbo: nowy przycisk. Trzymaj gaz do przodu i naciśnij Turbo – robot przyspiesza najwyżej na 1,5 sekundy. Puszczenie gazu, STOP i hamulec kończą Turbo od razu. Przycisk czeka w bibliotece: ikona kratki → przeciągnij „Turbo”.\n- Aktualizacje pobierają się teraz prosto z publicznej strony BotStudio.\n- Od 3.21 – Moje drony: każdy telefon łączy się tylko ze swoim dronem.\n- Od 3.21 – STOP: stały czerwony przycisk na górnym pasku.\n- Od 3.21 – bezpieczniejsza jazda: otwarte menu nie skręca robotem, zawieszony ekran zatrzymuje koła, polecenia z kart mają granice."
+}
