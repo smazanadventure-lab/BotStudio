@@ -1,8 +1,8 @@
 {
- "version": "3.22",
- "code": 43,
- "file": "BotStudio-3.22.apk",
- "size": 1586393,
- "sha256": "29dcf62166636f979a64de7fd351cb5a1fc43e24eaf413aeac2009d169b4b19a",
- "notes": "- Turbo: nowy przycisk. Trzymaj gaz do przodu i naciśnij Turbo – robot przyspiesza najwyżej na 1,5 sekundy. Puszczenie gazu, STOP i hamulec kończą Turbo od razu. Przycisk czeka w bibliotece: ikona kratki → przeciągnij „Turbo”.\n- Aktualizacje pobierają się teraz prosto z publicznej strony BotStudio.\n- Od 3.21 – Moje drony: każdy telefon łączy się tylko ze swoim dronem.\n- Od 3.21 – STOP: stały czerwony przycisk na górnym pasku.\n- Od 3.21 – bezpieczniejsza jazda: otwarte menu nie skręca robotem, zawieszony ekran zatrzymuje koła, polecenia z kart mają granice."
+ "version": "3.25",
+ "code": 46,
+ "file": "BotStudio-3.25.apk",
+ "size": 1747838,
+ "sha256": "fc3558ae4bd11e772cbdf9311056e877f6234494d6ba3d27d98b5684374e616d",
+ "notes": "- Sieć z kodu QR: ⚙ → Połączenie z robotem → „🏠 Przez sieć domową” → „📷 Weź sieć z kodu QR”. Nazwa i hasło wpisują się same.\n- Zrzut ekranu albo zdjęcie: kod pokazuje telefon z Androidem 10 lub nowszym (Ustawienia → Wi‑Fi → Twoja sieć → Udostępnij). Można też sfotografować kod z innego telefonu albo z naklejki na routerze.\n- Kilka dronów: aplikacja pamięta sieć do zamknięcia, więc następnemu dronowi wystarczy „Przełącz”.\n- Od 3.24 – starsze urządzenia: działa od Androida 4.2 (na Androidzie 4.x bez programowania bloczkami).\n- Od 3.23 – nowe ikony i kolor drona do wyboru w „Moje drony”."
 }
