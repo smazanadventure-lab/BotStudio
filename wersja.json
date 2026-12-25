@@ -1,8 +1,8 @@
 {
- "version": "3.26",
- "code": 47,
- "file": "BotStudio-3.26.apk",
- "size": 1747985,
- "sha256": "bc77db63bfb52a1f7e8267e89a4e8433e5c5437b87e3bf2f63054851843ce0ed",
- "notes": "- Spokojny górny pasek: wszystkie przyciski są jednakowe, ciemne i bez ramek. Kolor zostaje w ikonach: STOP jest lekko czerwony, „Program” lekko pomarańczowy, a włączony Hamulec albo Przechył zielony. STOP działa tak samo i jest w tym samym miejscu.\n- Hamulec bez drona nie świeci już na pomarańczowo. Pomarańczowy znaczy teraz tylko: dron jest połączony, a kamera nie widzi podłogi.\n- Poprawka: okienko „Szukam robota” nie zasłania przycisku „TRZYMAJ aby jechać”.\n- Poprawka: podpowiedź o przechylaniu telefonu stoi obok kierownicy, a nie pod nią.\n- Aktualizacje: okno „Masz najnowszą wersję” mówi, że świeżo wystawiona wersja bywa widoczna dopiero po kilku minutach."
+ "version": "3.27",
+ "code": 48,
+ "file": "BotStudio-3.27.apk",
+ "size": 1743241,
+ "sha256": "6dd3fec01ca7e61e1ec9e71cf3a3f9e6454e2d77206a3b0def94d5b172640b2b",
+ "notes": "- Górny pasek: każdy przycisk ma cienką obwódkę w innym kolorze. Napisy są zawsze białe.\n- Przyciski po prawej: białe obwódki, ikony i napisy.\n- Tło przycisków jest tylko lekko przyciemnione, a ikony i napisy mają ciemny brzeg, żeby było je widać na jasnym obrazie z kamery.\n- Włączony Hamulec albo Przechył ma grubszą obwódkę i kolorową ikonę, bez wypełnienia. „Cały obraz”, „Muzyka” i „Słuchaj” mają wtedy grubszą białą obwódkę.\n- Pomarańczowy i czerwony to nadal ostrzeżenia: pomarańczowy Hamulec = kamera nie widzi podłogi, pomarańczowa Muzyka = pauza, czerwone skoki = za słaba bateria.\n- Od 3.26: okienko „Szukam robota” nie zasłania przycisku „TRZYMAJ aby jechać”, a podpowiedź o przechylaniu stoi obok kierownicy."
 }
