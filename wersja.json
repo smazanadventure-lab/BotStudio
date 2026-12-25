@@ -1,8 +1,8 @@
 {
- "version": "3.30",
- "code": 51,
- "file": "BotStudio-3.30.apk",
+ "version": "3.31",
+ "code": 52,
+ "file": "BotStudio-3.31.apk",
  "size": 1755933,
- "sha256": "f90db31dc26000bbe37d58b66a1a5df72b497dfe5a654a9fb26dc84335099c73",
- "notes": "- Dron pamięta do 5 sieci domowych. Po włączeniu wybiera tę, którą widzi, a przy kilku najsilniejszą. Gdy nie widzi żadnej, wraca do swojej własnej sieci.\n- ⚙ → „📶 Sieci zapisane w dronie”: lista sieci, dodawanie (także z kodu QR) i usuwanie. Sieć można dodać wcześniej, bez przełączania drona.\n- Dotychczasowa sieć zostaje, nie trzeba jej wpisywać od nowa. Dron dostaje nowe pliki dopiero, gdy dodasz mu sieć albo go przełączysz.\n- Klucze sieci nie leżą już w folderze, który dron udostępnia innym przez FTP.\n- Poprawka dla starego Androida: okno ustawień nie wraca samo do pola „Stój! Kto idzie?”, a klawiatura otwiera się dopiero po dotknięciu pola."
+ "sha256": "3232ffd5f09ec7d29a979d8e2ee50195f98937ec84cdc975734cd9b2281ae731",
+ "notes": "- Przechył jest na początku wyłączony: po świeżej instalacji skręcasz suwakiem po prawej. Przechył włączysz przyciskiem „Przechył” na górnym pasku.\n- Krótsze ustawienia. Zniknęło to, co włącza się gdzie indziej: Przechył i Hamulec (górny pasek), znaki (menu Auto) i prędkość Auto (🐢 i 🐇 na pasku Auto).\n- Usunięte rzeczy, które nic nie ustawiały: żywe liczby z czujnika, ton testowy, adres robota i długie opisy.\n- „▸ Zaawansowane” na dole chowa to, co potrzebne rzadko: kalibrację, siłę skręcania za linią, zapas dźwięku, pasmo Wi‑Fi, Test robota i Dziennik przełączania.\n- Twój wybór zostaje: jeśli Przechył był już zapisany jako włączony, po aktualizacji nadal będzie włączony. Stuknij „Przechył” raz, a aplikacja to zapamięta."
 }
