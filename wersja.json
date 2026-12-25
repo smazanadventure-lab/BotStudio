@@ -1,8 +1,8 @@
 {
- "version": "3.33",
- "code": 54,
- "file": "BotStudio-3.33.apk",
- "size": 1764773,
- "sha256": "6b6261eea3a60c4cf774a281d8a17d571ec5622be196e321532ec10442c25209",
- "notes": "- Żółw i zając wróciły jako białe ikony z cienkiej kreski, takie jak pozostałe przyciski: żółw jedzie wolniej, zając szybciej.\n- Napis o sieci mówi prawdę. Aplikacja szuka drona w tej sieci Wi‑Fi, w której telefon jest teraz, i tak pisze. Zapamiętaną sieć podaje tylko jako ostatnią.\n- Podpowiedź w nowym miejscu: gdy telefon jest w innej sieci niż ostatnio, okienko mówi, jak połączyć się z dronem i dodać mu tę sieć.\n- Nazwy obecnej sieci aplikacja nie zna. Android podaje ją tylko aplikacjom ze zgodą na lokalizację, a o nią nie prosimy."
+ "version": "3.34",
+ "code": 55,
+ "file": "BotStudio-3.34.apk",
+ "size": 1768869,
+ "sha256": "71eb09076c061a63cb931dcb65491ddd777b5650e3532bdc11b17d05dc39c00c",
+ "notes": "- Postawa bez menu: stuknięcie przełącza normalna ↔ kopacz, a przytrzymanie (ok. pół sekundy) włącza balansowanie.\n- Koniec balansowania: stuknij przycisk jeszcze raz, dron wróci do normalnej postawy.\n- Napis na przycisku pokazuje, co jest teraz: „Postawa” (normalna), „Kopacz” albo „Balans”. W czasie zmiany i balansowania przycisk jest zakolorowany.\n- Przełączanie na sieć domową: aplikacja czeka teraz na potwierdzenie z drona. Wcześniej polecenie mogło się zgubić, a aplikacja i tak pisała „przełącza się”.\n- Wybór sieci z listy zapisanej w dronie: gdy nie wpiszesz hasła, aplikacja pyta, z którą zapisaną siecią dron ma się połączyć. Może też sam wybrać najsilniejszą.\n- Kilka dronów: okna i przycisk „Połącz z robotem” podają nazwę drona. Po przełączeniu aplikacja szuka tego, którego przełączasz, także gdy telefon jest przypisany do innego.\n- Powód, gdy się nie uda: po powrocie drona do własnej sieci aplikacja napisze dlaczego, np. złe hasło albo nie widzi sieci. Poda też sieci, które dron widział."
 }
