@@ -1,8 +1,8 @@
 {
- "version": "3.25",
- "code": 46,
- "file": "BotStudio-3.25.apk",
- "size": 1747838,
- "sha256": "fc3558ae4bd11e772cbdf9311056e877f6234494d6ba3d27d98b5684374e616d",
- "notes": "- Sieć z kodu QR: ⚙ → Połączenie z robotem → „🏠 Przez sieć domową” → „📷 Weź sieć z kodu QR”. Nazwa i hasło wpisują się same.\n- Zrzut ekranu albo zdjęcie: kod pokazuje telefon z Androidem 10 lub nowszym (Ustawienia → Wi‑Fi → Twoja sieć → Udostępnij). Można też sfotografować kod z innego telefonu albo z naklejki na routerze.\n- Kilka dronów: aplikacja pamięta sieć do zamknięcia, więc następnemu dronowi wystarczy „Przełącz”.\n- Od 3.24 – starsze urządzenia: działa od Androida 4.2 (na Androidzie 4.x bez programowania bloczkami).\n- Od 3.23 – nowe ikony i kolor drona do wyboru w „Moje drony”."
+ "version": "3.26",
+ "code": 47,
+ "file": "BotStudio-3.26.apk",
+ "size": 1747985,
+ "sha256": "bc77db63bfb52a1f7e8267e89a4e8433e5c5437b87e3bf2f63054851843ce0ed",
+ "notes": "- Spokojny górny pasek: wszystkie przyciski są jednakowe, ciemne i bez ramek. Kolor zostaje w ikonach: STOP jest lekko czerwony, „Program” lekko pomarańczowy, a włączony Hamulec albo Przechył zielony. STOP działa tak samo i jest w tym samym miejscu.\n- Hamulec bez drona nie świeci już na pomarańczowo. Pomarańczowy znaczy teraz tylko: dron jest połączony, a kamera nie widzi podłogi.\n- Poprawka: okienko „Szukam robota” nie zasłania przycisku „TRZYMAJ aby jechać”.\n- Poprawka: podpowiedź o przechylaniu telefonu stoi obok kierownicy, a nie pod nią.\n- Aktualizacje: okno „Masz najnowszą wersję” mówi, że świeżo wystawiona wersja bywa widoczna dopiero po kilku minutach."
 }
