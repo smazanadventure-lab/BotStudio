@@ -2,7 +2,7 @@
 
 Gotowa aplikacja **BotStudio** na Androida – do sterowania i programowania robotów Parrot Jumping Race (Max, Tuk-Tuk, Jett).
 
-## [⬇ Pobierz BotStudio 3.31](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
+## [⬇ Pobierz BotStudio 3.32](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
 
 Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
@@ -12,13 +12,11 @@ Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
 Od wersji 3.22 aplikacja sama sprawdza raz dziennie, czy jest tu nowsza (⚙ → Aktualizacje). Działa od Androida 4.2; programowanie bloczkami od Androida 5.
 
-## Co nowego w 3.31
+## Co nowego w 3.32
 
-- Przechył jest na początku wyłączony: po świeżej instalacji skręcasz suwakiem po prawej. Przechył włączysz przyciskiem „Przechył” na górnym pasku.
-- Krótsze ustawienia. Zniknęło to, co włącza się gdzie indziej: Przechył i Hamulec (górny pasek), znaki (menu Auto) i prędkość Auto (🐢 i 🐇 na pasku Auto).
-- Usunięte rzeczy, które nic nie ustawiały: żywe liczby z czujnika, ton testowy, adres robota i długie opisy.
-- „▸ Zaawansowane” na dole chowa to, co potrzebne rzadko: kalibrację, siłę skręcania za linią, zapas dźwięku, pasmo Wi‑Fi, Test robota i Dziennik przełączania.
-- Twój wybór zostaje: jeśli Przechył był już zapisany jako włączony, po aktualizacji nadal będzie włączony. Stuknij „Przechył” raz, a aplikacja to zapamięta.
+- Ekran nie obraca się już sam. Aplikacja zapamiętuje stronę, na której ją pierwszy raz otworzysz, i przy niej zostaje.
+- ⚙ → „🔄 Odwróć ekran (góra – dół)” przestawia obraz na drugą stronę, gdy zapamiętała się nie ta albo gdy trzymasz telefon odwrotnie.
+- Minus i plus zamiast żółwia i zająca: − jedzie wolniej, + szybciej. Są w tym samym stylu co pasek Auto.
 
 ---
 Projekt hobbystyczny, niezwiązany z firmą Parrot SA. Parrot i Jumping Race są jej znakami towarowymi.
