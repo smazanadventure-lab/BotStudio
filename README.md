@@ -2,7 +2,7 @@
 
 Gotowa aplikacja **BotStudio** na Androida – do sterowania i programowania robotów Parrot Jumping Race (Max, Tuk-Tuk, Jett).
 
-## [⬇ Pobierz BotStudio 3.27](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio-3.27.apk)
+## [⬇ Pobierz BotStudio 3.28](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio-3.28.apk)
 
 1. Otwórz tę stronę **na telefonie albo tablecie** i stuknij link powyżej.
 2. Otwórz pobrany plik. Android zapyta o zgodę na instalowanie z przeglądarki – potwierdź.
@@ -10,14 +10,11 @@ Gotowa aplikacja **BotStudio** na Androida – do sterowania i programowania rob
 
 Od wersji 3.22 aplikacja sama sprawdza raz dziennie, czy jest tu nowsza (⚙ → Aktualizacje). Działa od Androida 4.2; programowanie bloczkami od Androida 5.
 
-## Co nowego w 3.27
+## Co nowego w 3.28
 
-- Górny pasek: każdy przycisk ma cienką obwódkę w innym kolorze. Napisy są zawsze białe.
-- Przyciski po prawej: białe obwódki, ikony i napisy.
-- Tło przycisków jest tylko lekko przyciemnione, a ikony i napisy mają ciemny brzeg, żeby było je widać na jasnym obrazie z kamery.
-- Włączony Hamulec albo Przechył ma grubszą obwódkę i kolorową ikonę, bez wypełnienia. „Cały obraz”, „Muzyka” i „Słuchaj” mają wtedy grubszą białą obwódkę.
-- Pomarańczowy i czerwony to nadal ostrzeżenia: pomarańczowy Hamulec = kamera nie widzi podłogi, pomarańczowa Muzyka = pauza, czerwone skoki = za słaba bateria.
-- Od 3.26: okienko „Szukam robota” nie zasłania przycisku „TRZYMAJ aby jechać”, a podpowiedź o przechylaniu stoi obok kierownicy.
+- Hamulec i Przechył po włączeniu są lekko zabarwione swoim kolorem. Gdy Hamulec nie widzi podłogi, jest pomarańczowy.
+- Pozostałe przyciski zabarwiają się tylko na moment, gdy je naciśniesz: na górnym pasku w swoim kolorze, po prawej na niebiesko.
+- „Cały obraz” jest większy i sięga prawie do dolnej krawędzi ekranu (na dużym telefonie ma o prawie 1/3 większą powierzchnię). Mały napis z prędkością leży teraz w rogu obrazu.
 
 ---
 Projekt hobbystyczny, niezwiązany z firmą Parrot SA. Parrot i Jumping Race są jej znakami towarowymi.
