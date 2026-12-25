@@ -1,8 +1,8 @@
 {
- "version": "3.32",
- "code": 53,
- "file": "BotStudio-3.32.apk",
- "size": 1761349,
- "sha256": "42953a1bebd220f5e1bcbe42227d91ddcc5fe3baabc04c563f3719774c4645d4",
- "notes": "- Ekran nie obraca się już sam. Aplikacja zapamiętuje stronę, na której ją pierwszy raz otworzysz, i przy niej zostaje.\n- ⚙ → „🔄 Odwróć ekran (góra – dół)” przestawia obraz na drugą stronę, gdy zapamiętała się nie ta albo gdy trzymasz telefon odwrotnie.\n- Minus i plus zamiast żółwia i zająca: − jedzie wolniej, + szybciej. Są w tym samym stylu co pasek Auto."
+ "version": "3.33",
+ "code": 54,
+ "file": "BotStudio-3.33.apk",
+ "size": 1764773,
+ "sha256": "6b6261eea3a60c4cf774a281d8a17d571ec5622be196e321532ec10442c25209",
+ "notes": "- Żółw i zając wróciły jako białe ikony z cienkiej kreski, takie jak pozostałe przyciski: żółw jedzie wolniej, zając szybciej.\n- Napis o sieci mówi prawdę. Aplikacja szuka drona w tej sieci Wi‑Fi, w której telefon jest teraz, i tak pisze. Zapamiętaną sieć podaje tylko jako ostatnią.\n- Podpowiedź w nowym miejscu: gdy telefon jest w innej sieci niż ostatnio, okienko mówi, jak połączyć się z dronem i dodać mu tę sieć.\n- Nazwy obecnej sieci aplikacja nie zna. Android podaje ją tylko aplikacjom ze zgodą na lokalizację, a o nią nie prosimy."
 }

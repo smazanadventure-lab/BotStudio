@@ -2,7 +2,7 @@
 
 Gotowa aplikacja **BotStudio** na Androida – do sterowania i programowania robotów Parrot Jumping Race (Max, Tuk-Tuk, Jett).
 
-## [⬇ Pobierz BotStudio 3.32](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
+## [⬇ Pobierz BotStudio 3.33](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
 
 Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
@@ -12,11 +12,12 @@ Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
 Od wersji 3.22 aplikacja sama sprawdza raz dziennie, czy jest tu nowsza (⚙ → Aktualizacje). Działa od Androida 4.2; programowanie bloczkami od Androida 5.
 
-## Co nowego w 3.32
+## Co nowego w 3.33
 
-- Ekran nie obraca się już sam. Aplikacja zapamiętuje stronę, na której ją pierwszy raz otworzysz, i przy niej zostaje.
-- ⚙ → „🔄 Odwróć ekran (góra – dół)” przestawia obraz na drugą stronę, gdy zapamiętała się nie ta albo gdy trzymasz telefon odwrotnie.
-- Minus i plus zamiast żółwia i zająca: − jedzie wolniej, + szybciej. Są w tym samym stylu co pasek Auto.
+- Żółw i zając wróciły jako białe ikony z cienkiej kreski, takie jak pozostałe przyciski: żółw jedzie wolniej, zając szybciej.
+- Napis o sieci mówi prawdę. Aplikacja szuka drona w tej sieci Wi‑Fi, w której telefon jest teraz, i tak pisze. Zapamiętaną sieć podaje tylko jako ostatnią.
+- Podpowiedź w nowym miejscu: gdy telefon jest w innej sieci niż ostatnio, okienko mówi, jak połączyć się z dronem i dodać mu tę sieć.
+- Nazwy obecnej sieci aplikacja nie zna. Android podaje ją tylko aplikacjom ze zgodą na lokalizację, a o nią nie prosimy.
 
 ---
 Projekt hobbystyczny, niezwiązany z firmą Parrot SA. Parrot i Jumping Race są jej znakami towarowymi.
