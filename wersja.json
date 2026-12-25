@@ -1,8 +1,8 @@
 {
- "version": "3.28",
- "code": 49,
- "file": "BotStudio-3.28.apk",
- "size": 1743241,
- "sha256": "fc0d36cf88d219ede0b86f9468be85801bca74f1548865133ae6a6f10f51260a",
- "notes": "- Hamulec i Przechył po włączeniu są lekko zabarwione swoim kolorem. Gdy Hamulec nie widzi podłogi, jest pomarańczowy.\n- Pozostałe przyciski zabarwiają się tylko na moment, gdy je naciśniesz: na górnym pasku w swoim kolorze, po prawej na niebiesko.\n- „Cały obraz” jest większy i sięga prawie do dolnej krawędzi ekranu (na dużym telefonie ma o prawie 1/3 większą powierzchnię). Mały napis z prędkością leży teraz w rogu obrazu."
+ "version": "3.29",
+ "code": 50,
+ "file": "BotStudio-3.29.apk",
+ "size": 1747741,
+ "sha256": "9d5adf36e5af0577a4dad78050c794e462724eaba84c450a9a05cb7c3d3de44d",
+ "notes": "- Auto i STOP zamienione miejscami: Auto jest teraz pierwsze, STOP drugie.\n- Przyciski świecą, dopóki coś trwa: Muzyka, gdy gra; Triki, skoki, Kopnij, obroty, Postawa i Turbo, gdy dron to robi; Tekst, gdy mówi; Słuchaj, Mów i „Cały obraz”, gdy są włączone; Auto, gdy jedzie sam albo pilnuje Strażnik.\n- Czytelny pasek Auto: w pierwszej linii tryb i prędkość, w drugiej to, co dron teraz robi. Pasek jest ciemny z cienką niebieską obwódką, a ✕ zawsze widać.\n- Poprawka: nagrywanie podczas jazdy Auto kończy się samo po 60 sekundach, a licznik na czerwonym pasku działa. Wcześniej w czasie Auto stał w miejscu."
 }
