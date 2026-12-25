@@ -1,8 +1,8 @@
 {
- "version": "3.35",
- "code": 56,
- "file": "BotStudio-3.35.apk",
- "size": 1773036,
- "sha256": "96b79b323b8ba6877a43b173f47088160522765ce9ded80f0f79a2267baa325d",
- "notes": "- 🚀 Misje w programowaniu bloczkami: nowy przycisk na górnym pasku. Pierwsza misja to „Lądowanie na Marsie” z historią, listą rzeczy do przygotowania i pięcioma zadaniami.\n- Aplikacja sama odhacza zadania: jazdę i skręty liczy z klocków, a bazę dron widzi kamerą. Za wszystkie zadania naraz jest medal i czas do pobicia.\n- Podpowiedzi: dotknij zadania na dole ekranu. Jest też „💡 Gotowy program”.\n- Pasek w klockach: na telefonie Trasa, Otwórz, Zapisz i Pomoc mają same ikony, żeby zmieścić Misje."
+ "version": "3.36",
+ "code": 57,
+ "file": "BotStudio-3.36.apk",
+ "size": 1777132,
+ "sha256": "8b61950428128e0a0937b38988ba7dcd3ef1eb23e0d9acede531bc7f825a4578",
+ "notes": "- Żółw z małym minusem, zając z małym plusem w prawym górnym rogu: od razu widać, że jeden zwalnia, a drugi przyspiesza jazdę Auto."
 }

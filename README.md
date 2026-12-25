@@ -2,7 +2,7 @@
 
 Gotowa aplikacja **BotStudio** na Androida – do sterowania i programowania robotów Parrot Jumping Race (Max, Tuk-Tuk, Jett).
 
-## [⬇ Pobierz BotStudio 3.35](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
+## [⬇ Pobierz BotStudio 3.36](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
 
 Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
@@ -12,12 +12,9 @@ Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
 Od wersji 3.22 aplikacja sama sprawdza raz dziennie, czy jest tu nowsza (⚙ → Aktualizacje). Działa od Androida 4.2; programowanie bloczkami od Androida 5.
 
-## Co nowego w 3.35
+## Co nowego w 3.36
 
-- 🚀 Misje w programowaniu bloczkami: nowy przycisk na górnym pasku. Pierwsza misja to „Lądowanie na Marsie” z historią, listą rzeczy do przygotowania i pięcioma zadaniami.
-- Aplikacja sama odhacza zadania: jazdę i skręty liczy z klocków, a bazę dron widzi kamerą. Za wszystkie zadania naraz jest medal i czas do pobicia.
-- Podpowiedzi: dotknij zadania na dole ekranu. Jest też „💡 Gotowy program”.
-- Pasek w klockach: na telefonie Trasa, Otwórz, Zapisz i Pomoc mają same ikony, żeby zmieścić Misje.
+- Żółw z małym minusem, zając z małym plusem w prawym górnym rogu: od razu widać, że jeden zwalnia, a drugi przyspiesza jazdę Auto.
 
 ---
 Projekt hobbystyczny, niezwiązany z firmą Parrot SA. Parrot i Jumping Race są jej znakami towarowymi.
