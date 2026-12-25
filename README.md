@@ -4,7 +4,7 @@ Gotowa aplikacja **BotStudio** na Androida – do sterowania i programowania rob
 
 ## [⬇ Pobierz BotStudio 3.29](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
 
-Ten link zawsze pobiera najnowszą wersję.
+Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
 1. Otwórz tę stronę **na telefonie albo tablecie** i stuknij link powyżej.
 2. Otwórz pobrany plik. Android zapyta o zgodę na instalowanie z przeglądarki – potwierdź.
