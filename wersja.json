@@ -1,8 +1,8 @@
 {
- "version": "3.34",
- "code": 55,
- "file": "BotStudio-3.34.apk",
- "size": 1768869,
- "sha256": "71eb09076c061a63cb931dcb65491ddd777b5650e3532bdc11b17d05dc39c00c",
- "notes": "- Postawa bez menu: stuknięcie przełącza normalna ↔ kopacz, a przytrzymanie (ok. pół sekundy) włącza balansowanie.\n- Koniec balansowania: stuknij przycisk jeszcze raz, dron wróci do normalnej postawy.\n- Napis na przycisku pokazuje, co jest teraz: „Postawa” (normalna), „Kopacz” albo „Balans”. W czasie zmiany i balansowania przycisk jest zakolorowany.\n- Przełączanie na sieć domową: aplikacja czeka teraz na potwierdzenie z drona. Wcześniej polecenie mogło się zgubić, a aplikacja i tak pisała „przełącza się”.\n- Wybór sieci z listy zapisanej w dronie: gdy nie wpiszesz hasła, aplikacja pyta, z którą zapisaną siecią dron ma się połączyć. Może też sam wybrać najsilniejszą.\n- Kilka dronów: okna i przycisk „Połącz z robotem” podają nazwę drona. Po przełączeniu aplikacja szuka tego, którego przełączasz, także gdy telefon jest przypisany do innego.\n- Powód, gdy się nie uda: po powrocie drona do własnej sieci aplikacja napisze dlaczego, np. złe hasło albo nie widzi sieci. Poda też sieci, które dron widział."
+ "version": "3.35",
+ "code": 56,
+ "file": "BotStudio-3.35.apk",
+ "size": 1773036,
+ "sha256": "96b79b323b8ba6877a43b173f47088160522765ce9ded80f0f79a2267baa325d",
+ "notes": "- 🚀 Misje w programowaniu bloczkami: nowy przycisk na górnym pasku. Pierwsza misja to „Lądowanie na Marsie” z historią, listą rzeczy do przygotowania i pięcioma zadaniami.\n- Aplikacja sama odhacza zadania: jazdę i skręty liczy z klocków, a bazę dron widzi kamerą. Za wszystkie zadania naraz jest medal i czas do pobicia.\n- Podpowiedzi: dotknij zadania na dole ekranu. Jest też „💡 Gotowy program”.\n- Pasek w klockach: na telefonie Trasa, Otwórz, Zapisz i Pomoc mają same ikony, żeby zmieścić Misje."
 }
