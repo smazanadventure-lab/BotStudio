@@ -2,7 +2,7 @@
 
 Gotowa aplikacja **BotStudio** na Androida – do sterowania i programowania robotów Parrot Jumping Race (Max, Tuk-Tuk, Jett).
 
-## [⬇ Pobierz BotStudio 3.39](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
+## [⬇ Pobierz BotStudio 3.40](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
 
 Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
@@ -12,13 +12,13 @@ Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
 Od wersji 3.22 aplikacja sama sprawdza raz dziennie, czy jest tu nowsza (⚙ → Aktualizacje). Działa od Androida 4.2; programowanie bloczkami od Androida 5.
 
-## Co nowego w 3.39
+## Co nowego w 3.40
 
-- 👁 Kolor oczu na górnej belce: zielone → czerwone → pomarańczowe → zgaszone. Stuknięcie zmienia kolor, przytrzymanie otwiera listę, na której są też miganie i stroboskop. Ikona ma kolor oczu.
-- Nazwa drona w sieci Wi‑Fi: stuknij nazwę drona na górze ekranu → dron → „Zmień nazwę w sieci Wi‑Fi”. Dron musi być połączony. Tak nazywa się potem jego własna sieć i tak widać go w routerze.
-- 🎞 Płynniejszy obraz (⚙ → „🎞 Płynniejszy obraz…”): dron wysyła fabrycznie najwyżej 15 klatek na sekundę. Możesz wybrać do 25 albo do 30. Każdy dron ma swoje ustawienie.
-- Dotychczasowe „Zmień nazwę” nazywa się teraz „Zmień nazwę w aplikacji”. Ta nazwa jest tylko w tym telefonie.
-- „Przechył” na górnej belce jest na telefonie samą ikoną, żeby zmieściły się oczy i nazwa drona.
+- Pewniejszy start w sieci domowej. Gdy program drona przerwie łączenie, dron od razu zaczyna je od nowa. Po nieudanej próbie następna jest po 10 sekundach, potem po minucie, dalsze co 6 minut. Nie przeszkadza, gdy telefon jest połączony z siecią drona.
+- Dron nie zostaje bez sieci. Gdy zgubi sieć domową zaraz po starcie i nie może do niej wrócić, stawia własną.
+- 📜 Dziennik przełączania pokazuje powód ostatniej nieudanej próby, także gdy następna się udała. Zapisuje też Twoje wybory, na przykład zmianę drona.
+- 🎞 Płynniejszy obraz mówi, czy ustawienie już działa, i przypomina o świetle.
+- Wybór innego drona zamyka starą prośbę do Androida o sieć poprzedniego.
 
 ---
 Projekt hobbystyczny, niezwiązany z firmą Parrot SA. Parrot i Jumping Race są jej znakami towarowymi.
