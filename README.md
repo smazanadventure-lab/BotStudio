@@ -2,7 +2,7 @@
 
 Gotowa aplikacja **BotStudio** na Androida – do sterowania i programowania robotów Parrot Jumping Race (Max, Tuk-Tuk, Jett).
 
-## [⬇ Pobierz BotStudio 3.37](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
+## [⬇ Pobierz BotStudio 3.38](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
 
 Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
@@ -12,14 +12,14 @@ Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
 Od wersji 3.22 aplikacja sama sprawdza raz dziennie, czy jest tu nowsza (⚙ → Aktualizacje). Działa od Androida 4.2; programowanie bloczkami od Androida 5.
 
-## Co nowego w 3.37
+## Co nowego w 3.38
 
-- 🛟 Strażnik Wi‑Fi w dronie (⚙ → „🛟 Strażnik Wi‑Fi w dronie…”): gdy dron w sieci domowej przez kilkanaście sekund nie ma łączności, sam łączy się ponownie. Gdy dwie próby się nie udadzą, uruchamia się od nowa.
-- Strażnika włączasz osobno w każdym dronie i tak samo wyłączasz. Plików Parrota nie zmienia.
-- 📜 Dziennik przełączania pokazuje na początku, co strażnik widział w chwili zerwania.
-- 📦 Kopia skryptów drona (⚙ → Zaawansowane): zbiera skrypty i główny program drona do jednego pliku w Pobranych. Tylko czyta. Pomija zdjęcia, nagrania, zapisane sieci i hasła.
-- Podpowiedź po zniknięciu drona po skoku jest poprawiona: radzi krótko nacisnąć przycisk, a nie wyjmować baterię.
-- Aplikacja czeka dłużej na powrót drona do sieci domowej (4 minuty zamiast 2,5), żeby nie przeszkadzać mu w powrocie.
+- Sieć domowa zawsze pierwsza: po włączeniu, obudzeniu przyciskiem, odłączeniu kabla i resecie Wi‑Fi po kopnięciu dron sprawdza, czy widzi zapisaną sieć domową, i do niej wraca.
+- We własnej sieci dron sprawdza co 40 sekund, czy pojawiła się domowa. Gdy ktoś jest z nim połączony, nie przeszkadza.
+- Krótsze przerwy: łączenie z siecią domową zaczyna się wcześniej i nie szuka sieci, które już zna. Gdy się nie uda, dron odtwarza własną sieć bez restartu.
+- Każdy dron ma swoje ustawienie „🔁 Po włączeniu: sieć domowa”. Dotąd aplikacja pamiętała jedno dla wszystkich.
+- Strażnik Wi‑Fi nie budzi uśpionego drona (w 3.37 mógł go uruchomić ponownie).
+- 📜 Dziennik przełączania zaczyna się od resetów Wi‑Fi i naciśnięć przycisku zapisanych przez drona i mierzy czas każdego kroku.
 
 ---
 Projekt hobbystyczny, niezwiązany z firmą Parrot SA. Parrot i Jumping Race są jej znakami towarowymi.
