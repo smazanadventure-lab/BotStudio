@@ -1,8 +1,8 @@
 {
- "version": "3.36",
- "code": 57,
- "file": "BotStudio-3.36.apk",
- "size": 1777132,
- "sha256": "8b61950428128e0a0937b38988ba7dcd3ef1eb23e0d9acede531bc7f825a4578",
- "notes": "- Żółw z małym minusem, zając z małym plusem w prawym górnym rogu: od razu widać, że jeden zwalnia, a drugi przyspiesza jazdę Auto."
+ "version": "3.37",
+ "code": 58,
+ "file": "BotStudio-3.37.apk",
+ "size": 1785467,
+ "sha256": "7ecc32e4be449908c5cf1216dffbb502ab3f16b80e28464274be18b970e28953",
+ "notes": "- 🛟 Strażnik Wi‑Fi w dronie (⚙ → „🛟 Strażnik Wi‑Fi w dronie…”): gdy dron w sieci domowej przez kilkanaście sekund nie ma łączności, sam łączy się ponownie. Gdy dwie próby się nie udadzą, uruchamia się od nowa.\n- Strażnika włączasz osobno w każdym dronie i tak samo wyłączasz. Plików Parrota nie zmienia.\n- 📜 Dziennik przełączania pokazuje na początku, co strażnik widział w chwili zerwania.\n- 📦 Kopia skryptów drona (⚙ → Zaawansowane): zbiera skrypty i główny program drona do jednego pliku w Pobranych. Tylko czyta. Pomija zdjęcia, nagrania, zapisane sieci i hasła.\n- Podpowiedź po zniknięciu drona po skoku jest poprawiona: radzi krótko nacisnąć przycisk, a nie wyjmować baterię.\n- Aplikacja czeka dłużej na powrót drona do sieci domowej (4 minuty zamiast 2,5), żeby nie przeszkadzać mu w powrocie."
 }
