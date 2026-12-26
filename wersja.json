@@ -1,8 +1,8 @@
 {
- "version": "3.38",
- "code": 59,
- "file": "BotStudio-3.38.apk",
- "size": 1789563,
- "sha256": "7e2d90d9d7df3f9bd726de484175f29c7cc4d23de9d61834ecf11675093bb0d6",
- "notes": "- Sieć domowa zawsze pierwsza: po włączeniu, obudzeniu przyciskiem, odłączeniu kabla i resecie Wi‑Fi po kopnięciu dron sprawdza, czy widzi zapisaną sieć domową, i do niej wraca.\n- We własnej sieci dron sprawdza co 40 sekund, czy pojawiła się domowa. Gdy ktoś jest z nim połączony, nie przeszkadza.\n- Krótsze przerwy: łączenie z siecią domową zaczyna się wcześniej i nie szuka sieci, które już zna. Gdy się nie uda, dron odtwarza własną sieć bez restartu.\n- Każdy dron ma swoje ustawienie „🔁 Po włączeniu: sieć domowa”. Dotąd aplikacja pamiętała jedno dla wszystkich.\n- Strażnik Wi‑Fi nie budzi uśpionego drona (w 3.37 mógł go uruchomić ponownie).\n- 📜 Dziennik przełączania zaczyna się od resetów Wi‑Fi i naciśnięć przycisku zapisanych przez drona i mierzy czas każdego kroku."
+ "version": "3.39",
+ "code": 60,
+ "file": "BotStudio-3.39.apk",
+ "size": 1810679,
+ "sha256": "33cb5c0b28dc838d8b4ccab38ec3f8681875dc23757012de000fa95132d67139",
+ "notes": "- 👁 Kolor oczu na górnej belce: zielone → czerwone → pomarańczowe → zgaszone. Stuknięcie zmienia kolor, przytrzymanie otwiera listę, na której są też miganie i stroboskop. Ikona ma kolor oczu.\n- Nazwa drona w sieci Wi‑Fi: stuknij nazwę drona na górze ekranu → dron → „Zmień nazwę w sieci Wi‑Fi”. Dron musi być połączony. Tak nazywa się potem jego własna sieć i tak widać go w routerze.\n- 🎞 Płynniejszy obraz (⚙ → „🎞 Płynniejszy obraz…”): dron wysyła fabrycznie najwyżej 15 klatek na sekundę. Możesz wybrać do 25 albo do 30. Każdy dron ma swoje ustawienie.\n- Dotychczasowe „Zmień nazwę” nazywa się teraz „Zmień nazwę w aplikacji”. Ta nazwa jest tylko w tym telefonie.\n- „Przechył” na górnej belce jest na telefonie samą ikoną, żeby zmieściły się oczy i nazwa drona."
 }
