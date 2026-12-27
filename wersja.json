@@ -1,8 +1,8 @@
 {
- "version": "3.42",
- "code": 63,
- "file": "BotStudio-3.42.apk",
- "size": 1841583,
- "sha256": "06a960efe5801b8947372c574b3a2fd5c5fb18ae32866c2944bddbb69024748a",
- "notes": "- Głosy z mikrofonu drona brzmią normalnie. Dron nagrywa 16 000 próbek na sekundę, a aplikacja odtwarzała je, jakby było ich 8 000.\n- Ustaw znaki → Polecenia: pomarańczowy przycisk „Wstaw czynność” pod wierszem poleceń (już na niego nie nachodzi). Czynności mają te same ikony co na ekranie jazdy.\n- Nowe czynności: muzyka, głośność, odgłosy drona, kolor i miganie oczu, strażnik. Działają też na kartach QR.\n- Narysuj trasę palcem, a aplikacja zamieni ją na polecenia.\n- Program z klocków: na liście są też gotowe programy (np. „Taniec”, „Kwadrat”) i jest przycisk do edytora."
+ "version": "3.43",
+ "code": 64,
+ "file": "BotStudio-3.43.apk",
+ "size": 1871223,
+ "sha256": "718cdbc1da3cef33cb7fe6394c588c90adce00e7fbdbb21a155f074b0caee614",
+ "notes": "- Auto → Sterowanie dźwiękami: 1–4 klaśnięcia i gwizd. Gotowe od razu, np. 1 klaśnięcie = skok, gwizd = jedź, dopóki gwiżdżesz.\n- Auto → Ustaw dźwięki…: własne zachowanie dla każdego dźwięku, „Przywróć domyślne”, próba dźwięków bez drona.\n- Auto → Sterowanie głosem: mów po polsku, np. „jedź do przodu pół metra i zawróć”, „skocz”, „stop”.\n- Programowanie: podgląd obrazu ma ikonę kamery monitoringu (CCTV) zamiast filmowej."
 }
