@@ -2,7 +2,7 @@
 
 Gotowa aplikacja **BotStudio** na Androida – do sterowania i programowania robotów Parrot Jumping Race (Max, Tuk-Tuk, Jett).
 
-## [⬇ Pobierz BotStudio 3.43](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
+## [⬇ Pobierz BotStudio 3.45](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
 
 Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
@@ -12,12 +12,13 @@ Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
 Od wersji 3.22 aplikacja sama sprawdza raz dziennie, czy jest tu nowsza (⚙ → Aktualizacje). Działa od Androida 4.2; programowanie bloczkami od Androida 5.
 
-## Co nowego w 3.43
+## Co nowego w 3.45
 
-- Auto → Sterowanie dźwiękami: 1–4 klaśnięcia i gwizd. Gotowe od razu, np. 1 klaśnięcie = skok, gwizd = jedź, dopóki gwiżdżesz.
-- Auto → Ustaw dźwięki…: własne zachowanie dla każdego dźwięku, „Przywróć domyślne”, próba dźwięków bez drona.
-- Auto → Sterowanie głosem: mów po polsku, np. „jedź do przodu pół metra i zawróć”, „skocz”, „stop”.
-- Programowanie: podgląd obrazu ma ikonę kamery monitoringu (CCTV) zamiast filmowej.
+- Auto → „Kamera CCTV”. Dron stoi i patrzy, powoli obraca się i patrzy dalej. Gdy coś się ruszy, robi zdjęcie i nagrywa dźwięk.
+- Do wyboru: dookoła, na boki albo bez obracania; postój od 5 s do minuty; z dźwiękiem albo bez.
+- Działa też ze znaku i z karty (KAMERA CCTV) oraz głosem („włącz kamerę”).
+- Skrypty w dronie mają numer wersji (⚙ → „🔢 Skrypty w dronie”). Aplikacja napisze, gdy wgra nowsze.
+- Strażnik ma nową ikonę (syrena), a ikona CCTV należy teraz do kamery.
 
 ---
 Projekt hobbystyczny, niezwiązany z firmą Parrot SA. Parrot i Jumping Race są jej znakami towarowymi.

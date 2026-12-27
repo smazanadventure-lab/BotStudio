@@ -1,8 +1,8 @@
 {
- "version": "3.43",
- "code": 64,
- "file": "BotStudio-3.43.apk",
- "size": 1871223,
- "sha256": "718cdbc1da3cef33cb7fe6394c588c90adce00e7fbdbb21a155f074b0caee614",
- "notes": "- Auto → Sterowanie dźwiękami: 1–4 klaśnięcia i gwizd. Gotowe od razu, np. 1 klaśnięcie = skok, gwizd = jedź, dopóki gwiżdżesz.\n- Auto → Ustaw dźwięki…: własne zachowanie dla każdego dźwięku, „Przywróć domyślne”, próba dźwięków bez drona.\n- Auto → Sterowanie głosem: mów po polsku, np. „jedź do przodu pół metra i zawróć”, „skocz”, „stop”.\n- Programowanie: podgląd obrazu ma ikonę kamery monitoringu (CCTV) zamiast filmowej."
+ "version": "3.45",
+ "code": 66,
+ "file": "BotStudio-3.45.apk",
+ "size": 1888251,
+ "sha256": "33602f75e1fc81c6a8534b071e74d0df80d4b743d9ef02a1be09cb3a27ecfd73",
+ "notes": "- Auto → „Kamera CCTV”. Dron stoi i patrzy, powoli obraca się i patrzy dalej. Gdy coś się ruszy, robi zdjęcie i nagrywa dźwięk.\n- Do wyboru: dookoła, na boki albo bez obracania; postój od 5 s do minuty; z dźwiękiem albo bez.\n- Działa też ze znaku i z karty (KAMERA CCTV) oraz głosem („włącz kamerę”).\n- Skrypty w dronie mają numer wersji (⚙ → „🔢 Skrypty w dronie”). Aplikacja napisze, gdy wgra nowsze.\n- Strażnik ma nową ikonę (syrena), a ikona CCTV należy teraz do kamery."
 }
