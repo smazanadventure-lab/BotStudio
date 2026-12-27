@@ -1,8 +1,8 @@
 {
- "version": "3.45",
- "code": 66,
- "file": "BotStudio-3.45.apk",
- "size": 1888251,
- "sha256": "33602f75e1fc81c6a8534b071e74d0df80d4b743d9ef02a1be09cb3a27ecfd73",
- "notes": "- Auto → „Kamera CCTV”. Dron stoi i patrzy, powoli obraca się i patrzy dalej. Gdy coś się ruszy, robi zdjęcie i nagrywa dźwięk.\n- Do wyboru: dookoła, na boki albo bez obracania; postój od 5 s do minuty; z dźwiękiem albo bez.\n- Działa też ze znaku i z karty (KAMERA CCTV) oraz głosem („włącz kamerę”).\n- Skrypty w dronie mają numer wersji (⚙ → „🔢 Skrypty w dronie”). Aplikacja napisze, gdy wgra nowsze.\n- Strażnik ma nową ikonę (syrena), a ikona CCTV należy teraz do kamery."
+ "version": "3.46",
+ "code": 67,
+ "file": "BotStudio-3.46.apk",
+ "size": 1896515,
+ "sha256": "83e051e96f308c7c6ebe51546fafaa4c874aee1567cc9f8918ea1a9b04ce38c9",
+ "notes": "- ⚙ → „🔌 Łączność na kablu (próba)…”. Dron po włożeniu kabla zostaje połączony i jednocześnie się ładuje. Działa obraz, dźwięk, głos, oczy, Strażnik i Kamera CCTV.\n- Gdy dron jest na kablu, przy baterii widać ⚡, a jazda, skoki i triki są zablokowane. Koła nie dostają prądu.\n- To jednorazowa próba. Kończy się po wyjęciu kabla, po godzinie albo po ponownym włączeniu drona. Plików Parrota nie zmienia."
 }

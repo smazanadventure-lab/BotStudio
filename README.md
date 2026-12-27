@@ -2,7 +2,7 @@
 
 Gotowa aplikacja **BotStudio** na Androida – do sterowania i programowania robotów Parrot Jumping Race (Max, Tuk-Tuk, Jett).
 
-## [⬇ Pobierz BotStudio 3.45](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
+## [⬇ Pobierz BotStudio 3.46](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
 
 Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
@@ -12,13 +12,11 @@ Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
 Od wersji 3.22 aplikacja sama sprawdza raz dziennie, czy jest tu nowsza (⚙ → Aktualizacje). Działa od Androida 4.2; programowanie bloczkami od Androida 5.
 
-## Co nowego w 3.45
+## Co nowego w 3.46
 
-- Auto → „Kamera CCTV”. Dron stoi i patrzy, powoli obraca się i patrzy dalej. Gdy coś się ruszy, robi zdjęcie i nagrywa dźwięk.
-- Do wyboru: dookoła, na boki albo bez obracania; postój od 5 s do minuty; z dźwiękiem albo bez.
-- Działa też ze znaku i z karty (KAMERA CCTV) oraz głosem („włącz kamerę”).
-- Skrypty w dronie mają numer wersji (⚙ → „🔢 Skrypty w dronie”). Aplikacja napisze, gdy wgra nowsze.
-- Strażnik ma nową ikonę (syrena), a ikona CCTV należy teraz do kamery.
+- ⚙ → „🔌 Łączność na kablu (próba)…”. Dron po włożeniu kabla zostaje połączony i jednocześnie się ładuje. Działa obraz, dźwięk, głos, oczy, Strażnik i Kamera CCTV.
+- Gdy dron jest na kablu, przy baterii widać ⚡, a jazda, skoki i triki są zablokowane. Koła nie dostają prądu.
+- To jednorazowa próba. Kończy się po wyjęciu kabla, po godzinie albo po ponownym włączeniu drona. Plików Parrota nie zmienia.
 
 ---
 Projekt hobbystyczny, niezwiązany z firmą Parrot SA. Parrot i Jumping Race są jej znakami towarowymi.
