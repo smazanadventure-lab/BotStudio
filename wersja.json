@@ -1,8 +1,8 @@
 {
- "version": "3.41",
- "code": 62,
- "file": "BotStudio-3.41.apk",
- "size": 1806583,
- "sha256": "ed887902f504e72410b3802171fcb032d0a0448c7ea01165b0b264966a9a35be",
- "notes": "- Auto jest krótsze: zniknęły „Karty do wydruku”, „Znaki do wydruku” i „Własny kod QR…”. Rozpoznawanie kart i znaków działa jak dotąd, „Ustaw znaki…” zostaje.\n- Programowanie: podgląd obrazu z drona ma ikonę kamery 🎥. Aparat 📷 oznacza już tylko robienie zdjęcia.\n- Krótsza przerwa po obudzeniu i resecie: gdy router nie odpowiada, dron zaczyna łączenie od nowa po 4 sekundach. W Twoim dzienniku z 27.12 trwało to 12 sekund."
+ "version": "3.42",
+ "code": 63,
+ "file": "BotStudio-3.42.apk",
+ "size": 1841583,
+ "sha256": "06a960efe5801b8947372c574b3a2fd5c5fb18ae32866c2944bddbb69024748a",
+ "notes": "- Głosy z mikrofonu drona brzmią normalnie. Dron nagrywa 16 000 próbek na sekundę, a aplikacja odtwarzała je, jakby było ich 8 000.\n- Ustaw znaki → Polecenia: pomarańczowy przycisk „Wstaw czynność” pod wierszem poleceń (już na niego nie nachodzi). Czynności mają te same ikony co na ekranie jazdy.\n- Nowe czynności: muzyka, głośność, odgłosy drona, kolor i miganie oczu, strażnik. Działają też na kartach QR.\n- Narysuj trasę palcem, a aplikacja zamieni ją na polecenia.\n- Program z klocków: na liście są też gotowe programy (np. „Taniec”, „Kwadrat”) i jest przycisk do edytora."
 }
