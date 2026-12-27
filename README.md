@@ -2,7 +2,7 @@
 
 Gotowa aplikacja **BotStudio** na Androida – do sterowania i programowania robotów Parrot Jumping Race (Max, Tuk-Tuk, Jett).
 
-## [⬇ Pobierz BotStudio 3.40](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
+## [⬇ Pobierz BotStudio 3.41](https://github.com/smazanadventure-lab/BotStudio/raw/main/BotStudio.apk)
 
 Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
@@ -12,13 +12,11 @@ Krótki adres, zawsze najnowsza wersja: **https://is.gd/botstudio**
 
 Od wersji 3.22 aplikacja sama sprawdza raz dziennie, czy jest tu nowsza (⚙ → Aktualizacje). Działa od Androida 4.2; programowanie bloczkami od Androida 5.
 
-## Co nowego w 3.40
+## Co nowego w 3.41
 
-- Pewniejszy start w sieci domowej. Gdy program drona przerwie łączenie, dron od razu zaczyna je od nowa. Po nieudanej próbie następna jest po 10 sekundach, potem po minucie, dalsze co 6 minut. Nie przeszkadza, gdy telefon jest połączony z siecią drona.
-- Dron nie zostaje bez sieci. Gdy zgubi sieć domową zaraz po starcie i nie może do niej wrócić, stawia własną.
-- 📜 Dziennik przełączania pokazuje powód ostatniej nieudanej próby, także gdy następna się udała. Zapisuje też Twoje wybory, na przykład zmianę drona.
-- 🎞 Płynniejszy obraz mówi, czy ustawienie już działa, i przypomina o świetle.
-- Wybór innego drona zamyka starą prośbę do Androida o sieć poprzedniego.
+- Auto jest krótsze: zniknęły „Karty do wydruku”, „Znaki do wydruku” i „Własny kod QR…”. Rozpoznawanie kart i znaków działa jak dotąd, „Ustaw znaki…” zostaje.
+- Programowanie: podgląd obrazu z drona ma ikonę kamery 🎥. Aparat 📷 oznacza już tylko robienie zdjęcia.
+- Krótsza przerwa po obudzeniu i resecie: gdy router nie odpowiada, dron zaczyna łączenie od nowa po 4 sekundach. W Twoim dzienniku z 27.12 trwało to 12 sekund.
 
 ---
 Projekt hobbystyczny, niezwiązany z firmą Parrot SA. Parrot i Jumping Race są jej znakami towarowymi.

@@ -1,8 +1,8 @@
 {
- "version": "3.40",
- "code": 61,
- "file": "BotStudio-3.40.apk",
- "size": 1810679,
- "sha256": "98a6fc1acd72e91e5bf248a966bc8a80c5493bdcc475c8d9d6e4504293ec9cf2",
- "notes": "- Pewniejszy start w sieci domowej. Gdy program drona przerwie łączenie, dron od razu zaczyna je od nowa. Po nieudanej próbie następna jest po 10 sekundach, potem po minucie, dalsze co 6 minut. Nie przeszkadza, gdy telefon jest połączony z siecią drona.\n- Dron nie zostaje bez sieci. Gdy zgubi sieć domową zaraz po starcie i nie może do niej wrócić, stawia własną.\n- 📜 Dziennik przełączania pokazuje powód ostatniej nieudanej próby, także gdy następna się udała. Zapisuje też Twoje wybory, na przykład zmianę drona.\n- 🎞 Płynniejszy obraz mówi, czy ustawienie już działa, i przypomina o świetle.\n- Wybór innego drona zamyka starą prośbę do Androida o sieć poprzedniego."
+ "version": "3.41",
+ "code": 62,
+ "file": "BotStudio-3.41.apk",
+ "size": 1806583,
+ "sha256": "ed887902f504e72410b3802171fcb032d0a0448c7ea01165b0b264966a9a35be",
+ "notes": "- Auto jest krótsze: zniknęły „Karty do wydruku”, „Znaki do wydruku” i „Własny kod QR…”. Rozpoznawanie kart i znaków działa jak dotąd, „Ustaw znaki…” zostaje.\n- Programowanie: podgląd obrazu z drona ma ikonę kamery 🎥. Aparat 📷 oznacza już tylko robienie zdjęcia.\n- Krótsza przerwa po obudzeniu i resecie: gdy router nie odpowiada, dron zaczyna łączenie od nowa po 4 sekundach. W Twoim dzienniku z 27.12 trwało to 12 sekund."
 }
